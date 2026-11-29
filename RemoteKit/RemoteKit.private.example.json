@@ -1,0 +1,4 @@
+{
+  "tailscaleAuthKey": "PASTE_REUSABLE_TAILSCALE_AUTH_KEY_HERE",
+  "rustdeskPassword": "PASTE_YOUR_PERMANENT_RUSTDESK_PASSWORD_HERE"
+}

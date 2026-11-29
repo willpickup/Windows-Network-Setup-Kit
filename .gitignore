@@ -1,0 +1,16 @@
+# Local host instructions & personal hooks (never publish)
+GEMINI.md
+*.local.bat
+*.local.ps1
+
+# Private secrets & credentials
+*.private.json
+RemoteKit/RemoteKit.private.json
+
+# Large third-party installers (auto-downloaded on first run)
+RemoteKit/installers/*.msi
+
+# Logs & OS metadata
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,4 @@
+RemoteKit.private.json
+*.local.ps1
+*.local.bat
+installers/*.msi
